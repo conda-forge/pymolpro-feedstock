@@ -1,5 +1,5 @@
 {% set name = "pymolpro" %}
-{% set version = "1.22.2" %}
+{% set version = "1.22.3" %}
 
 package:
   name: {{ name|lower }}
@@ -7,7 +7,7 @@ package:
 
 source:
   url: https://github.com/molpro/pymolpro/archive/{{ version }}.tar.gz
-  sha256: 81faf1133dbca8208ea148932cf52dd6988541bebd64861b92e97944e687516d
+  sha256: 847c7c8e7c4e9889b7dce53268afda16f0718d8cc495f0aa66a0b7706cd476c1
 
 build:
   noarch: python
