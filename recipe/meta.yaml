@@ -7,7 +7,7 @@ package:
 
 source:
   url: https://github.com/molpro/pymolpro/archive/{{ version }}.tar.gz
-  sha256: 6898fc0a97b2455a7b7cf5c29dfb1b3970a663a2128ef92605eaa33ec5ef5feb
+  sha256: 72672e84c55b1561f529d78b74317faf70a114f81f8fa31ade061d9a0427a1e3
 
 build:
   noarch: python
