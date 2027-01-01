@@ -21,7 +21,7 @@ build:
     {{ PYTHON }} -m pip install . -vv
     cp pymolpro/run_molpro.py $PREFIX/bin/run_molpro.py
     cp pymolpro/run_molpro.py $PREFIX/bin/run_molpro
-  number: 0
+  number: 1
 
 requirements:
   host:
@@ -32,7 +32,7 @@ requirements:
     - wheel
   run:
     - python >={{ python_min }}
-    - pysjef >=1.45.31
+    - pysjef >=1.45.36
     - numpy
     - regex
     - lxml
